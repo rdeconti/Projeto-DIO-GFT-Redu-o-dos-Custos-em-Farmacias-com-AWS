@@ -1,0 +1,1 @@
+# Projeto-DIO-GFT-Redu-o-dos-Custos-em-Farmacias-com-AWS
